@@ -1,0 +1,282 @@
+.mini-kitaplik-container {
+  background: white;
+  min-height: 100vh;
+  padding: 40px 20px;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+.content-wrapper {
+  display: flex;
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.left-panel {
+  flex: 1;
+  background: #f5f5f5;
+  padding: 30px;
+  border-radius: 0;
+  border-left: 4px solid #17a2b8;
+}
+
+.left-panel h2 {
+  color: #333;
+  margin: 0 0 25px 0;
+  font-size: 24px;
+  font-weight: 600;
+}
+
+.search-header {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 20px;
+  align-items: stretch;
+}
+
+.search-box {
+  flex: 1;
+  background: white;
+  border-radius: 4px;
+  border: 1px solid #ddd;
+}
+
+.search-box input {
+  width: 100%;
+  padding: 12px 15px;
+  border: none;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+}
+
+.search-box input::placeholder {
+  color: #aaa;
+  font-size: 14px;
+}
+
+.search-box input:focus {
+  outline: none;
+}
+
+.category-dropdown {
+  position: relative;
+}
+
+.dropdown-btn {
+  padding: 12px 20px;
+  background: #17a2b8;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s;
+  white-space: nowrap;
+}
+
+.dropdown-btn:hover {
+  background: #138496;
+}
+
+.dropdown-menu {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  background: white;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  z-index: 100;
+  min-width: 130px;
+  margin-top: 4px;
+}
+
+.dropdown-item {
+  padding: 10px 15px;
+  cursor: pointer;
+  font-size: 14px;
+  transition: all 0.2s;
+  color: #333;
+}
+
+.dropdown-item:hover {
+  background: #f5f5f5;
+  color: #17a2b8;
+}
+
+.dropdown-item.active {
+  background: #e8f4f8;
+  color: #17a2b8;
+  font-weight: 600;
+}
+
+.books-list {
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.book-card {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 12px;
+  transition: all 0.3s;
+  background: white;
+}
+
+.book-card:hover {
+  box-shadow: 0 1px 4px rgba(0, 0, 0, 0.08);
+  border-color: #ccc;
+}
+
+.book-info {
+  flex: 1;
+}
+
+.book-card h3 {
+  margin: 0 0 8px 0;
+  color: #333;
+  font-size: 15px;
+  font-weight: 600;
+}
+
+.book-author {
+  margin: 4px 0;
+  color: #666;
+  font-size: 13px;
+}
+
+.book-category {
+  margin: 4px 0;
+  color: #999;
+  font-size: 12px;
+  font-weight: 500;
+}
+
+.favorite-btn {
+  background: #e8e8e8;
+  border: 1px solid #d0d0d0;
+  color: #999;
+  padding: 8px 16px;
+  border-radius: 20px;
+  cursor: pointer;
+  font-size: 14px;
+  font-weight: 500;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  flex-shrink: 0;
+  white-space: nowrap;
+}
+
+.favorite-btn:hover {
+  background: #d0d0d0;
+  border-color: #b0b0b0;
+  color: #666;
+}
+
+.favorite-btn.is-favorite {
+  background: #fffacd;
+  color: #333;
+  border-color: #f0e68c;
+}
+
+.favorite-btn.is-favorite:hover {
+  background: #ffe680;
+  border-color: #daa520;
+  color: #333;
+}
+
+.right-panel {
+  width: 320px;
+  background: white;
+  padding: 30px;
+  border-radius: 0;
+  height: fit-content;
+  border-left: 4px solid #ff1493;
+}
+
+.right-panel h3 {
+  color: #333;
+  margin: 0 0 20px 0;
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.favorites-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.favorite-item {
+  padding: 10px;
+  background: #fff5f8;
+  border-left: 3px solid #ff1493;
+  border-radius: 4px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 8px;
+}
+
+.favorite-title {
+  color: #333;
+  font-size: 13px;
+  font-weight: 500;
+  flex: 1;
+}
+
+.remove-favorite-btn {
+  background: white;
+  border: 1px solid #ddd;
+  color: #999;
+  padding: 4px 8px;
+  border-radius: 3px;
+  cursor: pointer;
+  font-size: 11px;
+  transition: all 0.3s;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.remove-favorite-btn:hover {
+  background: #ff1493;
+  color: white;
+  border-color: #ff1493;
+}
+
+.no-favorites {
+  color: #999;
+  text-align: center;
+  padding: 20px 0;
+  font-size: 13px;
+  font-style: italic;
+}
+
+.footer {
+  display: none;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+  .content-wrapper {
+    flex-direction: column;
+  }
+
+  .right-panel {
+    width: 100%;
+  }
+
+  .category-filters {
+    justify-content: flex-start;
+  }
+}
